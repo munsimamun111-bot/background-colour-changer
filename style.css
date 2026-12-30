@@ -1,0 +1,34 @@
+*,
+*::after,
+*::before{
+    margin:0;
+    padding:0;
+    list-style:none;
+    box-sizing:border-box;
+}
+#menu ul{
+    text-align:center;
+    margin-top:25px;
+}
+#menu li{
+    display:inline-block;
+    border:2px solid #ddd;
+    border-radius:5px;
+    width:100px;
+    height:100px;
+    box-shadow:0 0 10px #ddd;
+    margin:0  5px;
+    cursor:pointer;
+}
+#menu li.red{
+    background:#ff7675;
+}
+#menu li.green{
+    background:#81ecec;
+}
+#menu li.blue{
+    background:#74b9ff;
+}
+#menu li.pink{
+    background:#fd79a8;
+}
